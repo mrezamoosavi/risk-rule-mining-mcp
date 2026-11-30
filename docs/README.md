@@ -8,7 +8,7 @@ The repo [README](../README.md) explains what the tool does; this folder explain
 | [build-log.md](build-log.md) | Dated log of build sessions: what was done, what was learned |
 | [decisions/](decisions/) | Decision records, one file per decision, numbered in order |
 | [architecture/](architecture/) | Architecture notes and proposals |
-| [data/](data/) | Data dictionaries generated from the loaded databases |
+| [datasets/](datasets/) | Data dictionaries generated from the loaded databases |
 
 ## Conventions
 

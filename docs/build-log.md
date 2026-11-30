@@ -18,7 +18,7 @@ Newest first.
 
 - Repo created with MIT license, uv project, MCP server skeleton, pytest and GitHub Actions CI (Linux and macOS).
 - Loaded all 7 Home Credit tables (58M rows) into DuckDB. Applicant-level keys enforced as hard keys; loan-level keys kept as soft keys and measured, because the source does not fully honour them.
-- Profiling writes `meta_tables`, `meta_columns` and `meta_relationships` into the database and renders the [data dictionary](data/credit_data_dictionary.md). MCP tools live: `list_tables`, `describe_table`, `profile_table`, `get_metadata`.
+- Profiling writes `meta_tables`, `meta_columns` and `meta_relationships` into the database and renders the [data dictionary](datasets/credit_data_dictionary.md). MCP tools live: `list_tables`, `describe_table`, `profile_table`, `get_metadata`.
 - Findings: every child row links to a real applicant; 28% of `credit_card_balance` rows, 9% of installments and 3% of POS rows reference loans missing from `previous_application`; 11% of `bureau_balance` rows reference missing bureau credits. `HomeCredit_columns_description.csv` is Windows-1252.
 
 ## 2026-11-18: Problem and design
