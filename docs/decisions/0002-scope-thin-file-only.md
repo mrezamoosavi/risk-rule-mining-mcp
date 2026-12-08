@@ -1,7 +1,9 @@
 # 0002: Narrow scope to thin-file credit
 
-- Status: Accepted
+- Status: Superseded (2026-12-08)
 - Date: 2026-11-22
+
+> Superseded. The project scope is back to four domains in order (Credit, Treasury, AML, Derivatives) on one shared rule engine, with Postgres and a DuckDB fallback. Kept here as history.
 
 ## Decision
 
