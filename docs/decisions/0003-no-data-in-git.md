@@ -19,12 +19,13 @@ The data and the database are never committed. The repo ships download and build
 
 ## Layout
 
+The repo's local working copy holds the data too, ignored by git (see `.gitignore`):
+
 ```
-Portfolio/
-├── Credit/                    data, outside git
-│   ├── Data/                  raw Home Credit CSVs
-│   └── credit.duckdb          built database
-└── risk-rule-mining-mcp/      this repo
+Portfolio/Credit/              this repo
+├── Data/                      raw Home Credit CSVs, gitignored
+├── credit.duckdb              built database, gitignored
+├── src/ tests/ docs/ ...      tracked
 ```
 
 ## Follow-up
